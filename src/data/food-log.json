@@ -1,6 +1,33 @@
 {
   "entries": [
     {
+      "date": "2026-12-28",
+      "dish": "Dong po-fläsk: braserad fläsksida i shaoxingvin och soja",
+      "image": "/img/food-log/2026-12-28-dong-po-pork.jpg",
+      "source": {
+        "label": "Vendela – Woka ur!",
+        "url": "https://vendelawho.com/pages/boken"
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "dish": "Tataki på biff med soja och yuzu",
+      "image": "/img/food-log/2026-12-28-tataki-biff-soja-yuzu.jpg",
+      "source": {
+        "label": "Vendela – Woka ur!",
+        "url": "https://vendelawho.com/pages/boken"
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "dish": "Yukgaejang: högrevsgryta med nudlar",
+      "image": "/img/food-log/2026-12-27-yukgaejang-hogrevsgryta-nudlar.jpg",
+      "source": {
+        "label": "Vendela – Woka ur!",
+        "url": "https://vendelawho.com/pages/boken"
+      }
+    },
+    {
       "date": "2026-10-24",
       "dish": "Burrata med ugnsrostade tomater, het balsamicohonung och bacon",
       "image": "/img/food-log/2026-10-24-burrata-tomater-bacon.jpg"

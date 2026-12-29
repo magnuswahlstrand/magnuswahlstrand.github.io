@@ -69,6 +69,11 @@ const subtitle = formatMonth(oldest) + " – " + formatMonth(newest);
                 </time>
                 <h2 class="log-card-dish">{entry.dish}</h2>
                 {entry.notes && <p class="log-card-notes">{entry.notes}</p>}
+                {entry.source && (
+                  <p class="log-card-notes">
+                    Recept: <a href={entry.source.url}>{entry.source.label}</a>
+                  </p>
+                )}
               </div>
             </article>
           ))
@@ -276,6 +281,11 @@ const subtitle = formatMonth(oldest) + " – " + formatMonth(newest);
     color: #888;
     font-style: italic;
     line-height: 1.5;
+  }
+
+  .log-card-notes a {
+    color: inherit;
+    text-underline-offset: 2px;
   }
 
   @media (max-width: 768px) {
