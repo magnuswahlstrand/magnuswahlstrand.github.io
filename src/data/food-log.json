@@ -3,7 +3,11 @@
     {
       "date": "2026-12-29",
       "dish": "Banh mi",
-      "image": "/img/food-log/2026-12-29-banh-mi.jpg"
+      "image": "/img/food-log/2026-12-29-banh-mi.jpg",
+      "source": {
+        "label": "Vendela – Woka ur!",
+        "url": "https://vendelawho.com/pages/boken"
+      }
     },
     {
       "date": "2026-12-28",
